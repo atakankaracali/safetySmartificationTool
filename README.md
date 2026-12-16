@@ -3,7 +3,7 @@
 Prototype of the method for comparing safety smartification options for non-smart multi-apartment buildings.
 It was built for the master thesis of Atakan Karacali at Riga Technical University (2027).
 
-Live demo: <link>
+Live demo: https://safetysmartification.streamlit.app/
 
 ## What the tool does
 

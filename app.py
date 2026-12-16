@@ -105,7 +105,7 @@ def hazardSection(result):
         "L": item["L"],
         "C": item["C"],
         "R": item["R"],
-        "Weight w": round(item["w"], 2),
+        "Weight w": f'{item["w"]:.2f}',
         "Applied rules": "; ".join(item["rules"]) if item["rules"] else "-",
     } for item in result["hazardWeights"].values()]
     st.dataframe(pd.DataFrame(rows), hide_index=True)

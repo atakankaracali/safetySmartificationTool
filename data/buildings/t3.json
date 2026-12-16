@@ -1,0 +1,19 @@
+{
+  "id": "T3",
+  "name": "Moderate seismic zone",
+  "constructionType": "concrete",
+  "floors": 5,
+  "apartments": 60,
+  "staircases": 4,
+  "gasSupply": true,
+  "apartmentsWithGas": 60,
+  "fuelBurningAppliances": true,
+  "apartmentsWithFuel": 60,
+  "fuelBurningHeating": false,
+  "wiringOlderThan30Years": true,
+  "seismicZone": "moderate",
+  "basementOrFloodProne": true,
+  "availableNetworks": ["wifi", "zigbee", "cellular", "internet"],
+  "currentLevels": { "fire": 1, "gas": 0, "co": 0, "water": 0, "electrical": 0, "structural": 0 },
+  "budget": 1000
+}

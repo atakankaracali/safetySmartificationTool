@@ -1,0 +1,16 @@
+.block-container {
+    padding-top: 2rem;
+    max-width: 1200px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.5rem;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #5B6470;
+}
+
+[data-testid="stSidebar"] h2 {
+    font-size: 1.1rem;
+}

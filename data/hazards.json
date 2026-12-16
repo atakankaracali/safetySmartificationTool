@@ -1,0 +1,8 @@
+{
+  "fire":       { "name": "Fire and smoke",          "L": 3, "C": 4 },
+  "gas":        { "name": "Gas leak",                "L": 2, "C": 5 },
+  "co":         { "name": "Carbon monoxide",         "L": 2, "C": 4 },
+  "water":      { "name": "Water leak and flooding", "L": 4, "C": 2 },
+  "electrical": { "name": "Electrical fault",        "L": 3, "C": 3 },
+  "structural": { "name": "Structural movement",     "L": 1, "C": 4 }
+}
